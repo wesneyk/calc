@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Skaičiuotuvas</string>
+    <string name="title_standard">Standartinis</string>
+
+    <!-- Button labels -->
+    <string name="btn_percent">%</string>
+    <string name="btn_ce">CE</string>
+    <string name="btn_c">C</string>
+    <string name="btn_reciprocal">1/x</string>
+    <string name="btn_square">x²</string>
+    <string name="btn_sqrt">²√x</string>
+    <string name="btn_divide">÷</string>
+    <string name="btn_multiply">×</string>
+    <string name="btn_subtract">−</string>
+    <string name="btn_add">+</string>
+    <string name="btn_negate">+/−</string>
+    <string name="btn_decimal">,</string>
+    <string name="btn_equals">=</string>
+
+    <!-- Digit buttons -->
+    <string name="btn_0">0</string>
+    <string name="btn_1">1</string>
+    <string name="btn_2">2</string>
+    <string name="btn_3">3</string>
+    <string name="btn_4">4</string>
+    <string name="btn_5">5</string>
+    <string name="btn_6">6</string>
+    <string name="btn_7">7</string>
+    <string name="btn_8">8</string>
+    <string name="btn_9">9</string>
+
+    <!-- Memory buttons -->
+    <string name="btn_mc">MC</string>
+    <string name="btn_mr">MR</string>
+    <string name="btn_m_plus">M+</string>
+    <string name="btn_m_minus">M−</string>
+    <string name="btn_ms">MS</string>
+    <string name="btn_m_dropdown">M▾</string>
+
+    <!-- Expression function names -->
+    <string name="expr_sqr">kvd(%s)</string>
+    <string name="expr_sqrt">√(%s)</string>
+    <string name="expr_reciprocal">1/(%s)</string>
+    <string name="expr_negate">prkst(%s)</string>
+
+    <!-- Errors -->
+    <string name="error_divide_by_zero">Negalima dalinti iš nulio</string>
+    <string name="error_invalid_input">Netinkama įvestis</string>
+    <string name="error_overflow">Perpildymas</string>
+
+    <!-- History -->
+    <string name="history_empty">Istorijos dar nėra</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_menu">Meniu</string>
+    <string name="cd_history">Istorija</string>
+    <string name="cd_backspace">Trinti</string>
+    <string name="cd_delete_history">Išvalyti istoriją</string>
+    <string name="cd_keep_on_top">Laikyti viršuje</string>
+    <string name="cd_close_history">Uždaryti istoriją</string>
+</resources>
